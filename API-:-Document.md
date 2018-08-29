@@ -70,7 +70,7 @@ _____
 xxx
 _____
 
-# Document Uitl.
+# Document Utility.
 _____
 
 ## 1. Auto generate document number
