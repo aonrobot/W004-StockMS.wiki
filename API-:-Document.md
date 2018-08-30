@@ -1,3 +1,12 @@
+____
+
+#### Document type
+##### 1. transfer       = tf
+##### 2. invoice        = inv
+##### 3. purchase order = po
+
+____
+
 ## 1. Create
 ก่อนเริ่มการสร้างระบบจะทำการเช็คก่อนว่า product ทั้งหมดใน lineitems มีของใน inventory ทั้งหมดแล้ว ถ้าไม่จะทำการ return created false
 ### Description
