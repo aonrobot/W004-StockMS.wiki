@@ -7,8 +7,8 @@
 {
   "detail" : {
     "number": "",
-    "customer_id": 0,
-    "ref_id": 0,
+    "customer_id": null,
+    "ref_id": null,
     "source_wh_id": 1,
     "target_wh_id": null,
     "type": "inv",
