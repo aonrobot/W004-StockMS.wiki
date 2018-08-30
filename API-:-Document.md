@@ -73,11 +73,136 @@ ____
 ```
 _____
 
-## 2. Update
+## 2. Show
+
+### 2.1) by doc number
+### Description
+(method: get) : **/api/document/{number}**           // ex. TF201808302129001
+
+(method: get) : **/api/document?number={number}**    // ex. TF201808302129001
+### Result
+#### found
+###### Example
+```json
+{
+    "id": 15,
+    "number": "TF201808302129001",
+    "customer_id": null,
+    "ref_id": null,
+    "source_wh_id": null,
+    "target_wh_id": 1,
+    "type": "tf",
+    "tax_type": null,
+    "comment": "",
+    "status": "complete",
+    "date": "2018-08-30",
+    "created_at": "2018-08-30 21:29:26",
+    "updated_at": "2018-08-30 21:29:26"
+}
+```
+#### not found
+###### Example
+```json
+{}
+```
+
+### 2.2) by type
+### Description
+(method: get) : **/api/document?type={type}**    // ex. inv
+### Result
+#### found
+###### Example
+```json
+[
+    {
+        "id": 1,
+        "number": "1",
+        "customer_id": 0,
+        "ref_id": 0,
+        "source_wh_id": 1,
+        "target_wh_id": null,
+        "type": "inv",
+        "tax_type": "with_no_tax",
+        "comment": "no comment",
+        "status": "create",
+        "date": "2018-08-30",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 8,
+        "number": "INV201808301949001",
+        "customer_id": null,
+        "ref_id": null,
+        "source_wh_id": 1,
+        "target_wh_id": null,
+        "type": "inv",
+        "tax_type": null,
+        "comment": null,
+        "status": "create",
+        "date": "2018-08-29",
+        "created_at": "2018-08-30 19:49:43",
+        "updated_at": "2018-08-30 19:49:43"
+    },
+    {
+        "id": 9,
+        "number": "INV201808302102001",
+        "customer_id": null,
+        "ref_id": null,
+        "source_wh_id": 1,
+        "target_wh_id": null,
+        "type": "inv",
+        "tax_type": null,
+        "comment": null,
+        "status": "create",
+        "date": "2018-08-29",
+        "created_at": "2018-08-30 21:02:26",
+        "updated_at": "2018-08-30 21:02:26"
+    }
+]
+```
+#### not found
+###### Example
+```json
+[]
+```
+
+### 2.2) by id
+### Description
+(method: get) : **/api/document?id={id}**    // ex. 7
+### Result
+#### found
+###### Example
+```json
+{
+    "id": 7,
+    "number": "TF201808301942001",
+    "customer_id": null,
+    "ref_id": null,
+    "source_wh_id": null,
+    "target_wh_id": 1,
+    "type": "tf",
+    "tax_type": null,
+    "comment": "",
+    "status": "complete",
+    "date": "2018-08-30",
+    "created_at": "2018-08-30 19:42:25",
+    "updated_at": "2018-08-30 19:42:25"
+}
+```
+#### not found
+###### Example
+```json
+{}
+```
+
+_____
+
+## 3. Update
 xxx
 _____
 
-## 3. Delete
+## 4. Delete
 xxx
 _____
 
