@@ -29,7 +29,7 @@ ____
   },
   "lineitems" : [
    {
-      "product_id": 1,
+      "product_code": "P0001",
       "amount": 12,
       "price": 100,
       "discount": 200
