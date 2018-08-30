@@ -11,10 +11,10 @@
     "ref_id": null,
     "source_wh_id": 1,
     "target_wh_id": null,
-    "type": "inv",
+    "type": "inv",                  (tf, inv, po)    
     "tax_type": "without_tax",
     "comment": "",
-    "status": "create",
+    "status": "create",             (create, waitTF, complete)
     "date": "2018-08-29"
   },
   "lineitems" : [
