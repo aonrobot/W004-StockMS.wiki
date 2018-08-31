@@ -22,7 +22,7 @@ ____
     "source_wh_id": 1,
     "target_wh_id": null,
     "type": "inv",                  (tf, inv, po)    
-    "tax_type": "without_tax",
+    "tax_type": "withoutTax",
     "comment": "",
     "status": "create",             (create, waitTF, complete)
     "date": "2018-08-29"
