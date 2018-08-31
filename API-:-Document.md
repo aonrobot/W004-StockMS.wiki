@@ -25,7 +25,7 @@ ____
     "tax_type": "withoutTax",
     "comment": "",
     "status": "create",             (create, waitTF, complete)
-    "date": "2018-08-29"
+    "date": "29/08/2018"
   },
   "lineitems" : [
    {
