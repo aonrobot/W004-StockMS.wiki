@@ -24,7 +24,7 @@ ____
     "type": "inv",                  (tf, inv, po)    
     "tax_type": "withoutTax",
     "comment": "",
-    "status": "create",             (create, waitTF, complete)
+    "status": "create",             (create, waitTF, complete, cancel)
     "date": "29/08/2018"
   },
   "lineitems" : [
