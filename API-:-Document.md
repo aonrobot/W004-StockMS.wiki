@@ -236,4 +236,13 @@ _____
 ```json
 "INV2018082901"
 ```
+
+## 2. Revenue
+### Description
+(method: get) : **/api/document/service/revenue/{type}** type (today, thisMonth, thisYear)
+### Result
+###### Example
+```json
+"1234"
+```
 _____
