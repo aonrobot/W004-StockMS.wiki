@@ -85,8 +85,8 @@ _____
 ###### Example
 ```json
 {
-    "id": 15,
-    "number": "TF201808302129001",
+    "id": 5,
+    "number": "TF201809021329001",
     "customer_id": null,
     "ref_id": null,
     "source_wh_id": null,
@@ -95,9 +95,32 @@ _____
     "tax_type": null,
     "comment": "",
     "status": "complete",
-    "date": "2018-08-30",
-    "created_at": "2018-08-30 21:29:26",
-    "updated_at": "2018-08-30 21:29:26"
+    "date": "2018-09-02",
+    "created_at": "2018-09-02 13:29:24",
+    "updated_at": "2018-09-02 13:29:24",
+    "lineitems": {
+        "id": 4,
+        "document_id": 5,
+        "product_id": 1,
+        "amount": 18,
+        "price": "100.54",
+        "discount": "0.00",
+        "total": "1809.72",
+        "quantity": 20,
+        "created_at": "2018-09-02 13:29:24",
+        "updated_at": "2018-09-02 13:29:24",
+        "product": {
+            "product_id": 1,
+            "category_id": 1,
+            "code": "P0001",
+            "name": "Product ที่ฉันรักที่สุด",
+            "unitName": "ชิ้น",
+            "description": "รายละเอียด Product",
+            "status": "active",
+            "created_at": "2018-09-02 13:02:28",
+            "updated_at": "2018-09-02 13:29:24"
+        }
+    }
 }
 ```
 #### not found
