@@ -200,17 +200,17 @@ _____
 
 ## 3. Update
 ### Description
-(method: put) : **localhost/api/document/{document number}**
+(method: put) : **/api/document/{document number}**
 (body: application/json)
 ```json
 {
   "detail" : {
-    "comment": "eiei",
-    "date": "29/08/2018"
+     "comment": "eiei",
+     "date": "29/08/2018"
   },
   "lineitems" : [
-   {
-   	  "id": 9,
+    {
+      "id": 9,
       "amount": 10,
       "price": 100,
       "discount": 0
@@ -221,7 +221,11 @@ _____
 _____
 
 ## 4. Delete
-(method: delete) : **localhost/api/document/{document number}**
+(method: delete) : **/api/document/{document number}**
+_____
+
+## 5. Delete Line Item
+(method: delete) : **/api/lineitem/{line item id}**
 _____
 
 # Document Utility.
